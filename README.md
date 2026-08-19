@@ -1,3 +1,5 @@
+
+
 # Fake_IDcard_generater
 
 1. 用于生成训练卡片分类器用，不要用作非法用途
@@ -10,7 +12,7 @@
 
 # Usage
 
-1. 在avater里放置头像材料，然后自己配置avatrt_path
+1. 在avater里放置头像材料，然后自己配置avater_path
 
 ![image-20210708173704706](https://i.loli.net/2021/07/08/lVwCEyiJv4XQ51N.png)
 
